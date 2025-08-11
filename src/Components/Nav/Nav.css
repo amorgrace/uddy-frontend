@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 60px;
+  position: fixed; /* overlay on top of image */
+  top: 3%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 1400px;
+
+  background-color: rgba(255, 255, 255, 0); /* optional: translucent */
+  backdrop-filter: blur(10px); /* optional: frosted glass effect */
+
+  border-radius: 70px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  z-index: 10; /* stay above image */
+
+}
+
+.nav-items,
+.cart-user {
+  display: flex;
+  gap: 40px;
+}
+
+.nav-items a,
+.cart-user a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-items a::after,
+.cart-user a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  height: 2px;
+  width: 0;
+  background-color: black;
+  transition: width 0.3s ease;
+}
+
+.nav-items a:hover::after,
+.cart-user a:hover::after {
+  width: 100%;
+}
+
+.logo-container {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.logo-container h1 {
+  margin: 0;
+  font-size: 32px;
+  color: #111;
+  font-family: "Henny Penny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
